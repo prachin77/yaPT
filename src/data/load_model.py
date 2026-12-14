@@ -22,4 +22,7 @@ tokenizer = AutoTokenizer.from_pretrained(model_path)
 # - moves the finished model to the GPU (or keeps it on the CPU)
 model = AutoModelForCausalLM.from_pretrained(model_path).to(device)
 
-print(f"Loaded {model_id} on {device}")
+print(f"Loaded {model_id} successfully!")
+print(f"Device: {device}")
+print(f"Model type: {model.config.model_type}")
+print(f"Parameters: {model.num_parameters():,}")
